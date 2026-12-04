@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  min-height: 100vh;
+}
+
+body {
+  background: #eef1f7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cdd6e6; border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #b3c0d6; }
+
+/* Collapse the design's 2-column grids on narrow viewports */
+@media (max-width: 760px) {
+  .ov-grid,
+  .explain-callout,
+  .bt-grid {
+    grid-template-columns: 1fr !important;
+  }
+}

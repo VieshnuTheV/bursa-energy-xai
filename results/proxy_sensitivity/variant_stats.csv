@@ -1,0 +1,5 @@
+variant,total_return,return_corr_with_thesis_proxy,direction_agreement,share_up_days,share_zero_return_days,ann_vol
+proxy14_drift,0.028,1.0,1.0,0.4992,0.0008,0.2021
+proxy14_rebal,0.2761,0.9788,0.9346,0.4943,0.0008,0.2361
+official7_drift,-0.1703,0.9254,0.8456,0.4788,0.0008,0.3447
+official7_rebal,0.0703,0.9107,0.8407,0.4755,0.0008,0.3769

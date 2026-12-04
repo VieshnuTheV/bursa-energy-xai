@@ -1,0 +1,10 @@
+model,ranked_by,top5,n_helps,n_hurts,mean_lofo_dmcc
+logreg,SHAP,"brent_return, sentiment_std, ret_1d, bb_pct_b, headline_count",1,0,-0.002
+logreg,LIME,"brent_return, ret_1d, sentiment_std, ret_1d_lag1, bb_width",1,0,0.0056
+logreg,Permutation,"brent_return, sentiment_std, ret_1d, bb_pct_b, share_positive",1,0,0.0056
+random_forest,SHAP,"brent_return, ret_1d_lag1, ret_1d_lag2, ret_1d, bb_width",1,0,0.0228
+random_forest,LIME,"brent_return, ret_1d_lag1, ret_1d_lag2, ret_1d, bb_width",1,0,0.0228
+random_forest,Permutation,"brent_return, macd_hist, sentiment_std, ret_1d, sentiment_vol_3d",1,0,0.0313
+xgboost,SHAP,"brent_return, ret_1d_lag1, ret_1d_lag2, ret_1d, sentiment_score_lag2",1,0,0.0199
+xgboost,LIME,"brent_return, ret_1d_lag1, ret_1d, ret_1d_lag2, sentiment_score_lag2",1,0,0.0199
+xgboost,Permutation,"brent_return, usdmyr_return, ret_1d, ret_1d_lag1, sentiment_std",1,0,0.0336

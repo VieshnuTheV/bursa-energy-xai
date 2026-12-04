@@ -1,0 +1,13 @@
+model,feature_set,accuracy,f1_macro,roc_auc,mcc
+logreg,baseline,0.5959,0.586,0.6275,0.2143
+random_forest,baseline,0.5592,0.5301,0.6281,0.157
+xgboost,baseline,0.5796,0.5768,0.6234,0.1678
+lstm,baseline,0.551,0.5427,0.6083,0.1159
+logreg,full,0.5551,0.5551,0.5917,0.1116
+random_forest,full,0.5918,0.5812,0.6061,0.2065
+xgboost,full,0.4776,0.3981,0.583,-0.0356
+lstm,full,0.498,0.4856,0.5264,0.006
+logreg,sentiment,0.4776,0.4737,0.4643,-0.0495
+random_forest,sentiment,0.4939,0.4937,0.4839,-0.0126
+xgboost,sentiment,0.4898,0.3357,0.5008,0.0622
+lstm,sentiment,0.5184,0.4451,0.5668,0.089

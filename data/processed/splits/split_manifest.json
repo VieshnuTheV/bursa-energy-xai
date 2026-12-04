@@ -1,0 +1,27 @@
+{
+  "source": "feature_matrix.csv",
+  "n_features": 29,
+  "smote_applied": false,
+  "smote_reason": "labels balanced (~49/51 in every split); avoids temporal distortion",
+  "scaling": "StandardScaler fit on train only; applied per-model in Phase 6",
+  "splits": {
+    "train": {
+      "rows": 701,
+      "date_start": "2020-02-20",
+      "date_end": "2022-12-30",
+      "up_pct": 0.4879
+    },
+    "val": {
+      "rows": 244,
+      "date_start": "2023-01-03",
+      "date_end": "2023-12-29",
+      "up_pct": 0.5123
+    },
+    "test": {
+      "rows": 245,
+      "date_start": "2024-01-02",
+      "date_end": "2024-12-27",
+      "up_pct": 0.5143
+    }
+  }
+}

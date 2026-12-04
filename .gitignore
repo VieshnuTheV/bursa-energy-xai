@@ -1,0 +1,33 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+
+# Data not redistributed (rebuilt by notebooks 01-03)
+data/raw/
+data/validation/
+data/interim/news_*.csv
+data/interim/daily_news.csv
+data/processed/splits/*.pkl
+data/processed/splits/*.joblib
+
+# Trained models (rebuilt by notebook 06)
+models/
+
+# Node
+node_modules/
+web-dashboard/dist/
+
+# Office lock / temp files
+~$*
+~WRL*.tmp
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

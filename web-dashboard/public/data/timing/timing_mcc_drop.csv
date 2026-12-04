@@ -1,0 +1,8 @@
+feature_set,model,mcc_same_day,mcc_close_safe,drop,drop_ci_low,drop_ci_high
+baseline,logreg,0.1922,0.0449,0.1473,0.0672,0.2271
+baseline,random_forest,0.1673,0.043,0.1243,0.058,0.2007
+baseline,xgboost,0.151,0.0402,0.1108,0.0228,0.1977
+full,logreg,0.1316,0.0906,0.041,-0.0447,0.1187
+full,random_forest,0.1898,0.0341,0.1557,0.0617,0.2445
+full,xgboost,0.1257,0.0428,0.0829,0.0051,0.1687
+brent_only,logreg,0.1835,-0.0114,0.1949,0.1068,0.2778

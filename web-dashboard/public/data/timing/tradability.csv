@@ -1,0 +1,7 @@
+config,mcc_close_to_close,mcc_gap,mcc_intraday,close_to_close_total_return,close_to_close_sharpe,open_to_close_total_return,open_to_close_sharpe
+same_day / baseline / logreg (default),0.1922,0.1951,0.0953,0.3114,1.607,-0.0498,-0.341
+same_day / baseline / logreg (thresh),0.1927,0.2045,0.1015,0.4687,1.87,-0.0683,-0.365
+same_day / brent_only / logreg (default),0.1835,0.2076,0.1217,0.3594,1.936,-0.0081,-0.061
+same_day / baseline / random_forest (default),0.1673,0.1858,0.0858,0.2884,1.305,-0.0762,-0.449
+close_safe / baseline / logreg (default),0.0449,0.0377,0.0309,0.0035,0.024,-0.1026,-0.824
+buy_and_hold,,,,0.1921,,-0.2732,

@@ -1,0 +1,7 @@
+protocol,feature_set,2022,2023,2024
+close_safe,baseline,0.0012,0.1344,0.0414
+close_safe,full,-0.0032,-0.0814,-0.0882
+close_safe,sentiment,-0.0487,-0.0022,0.1011
+same_day,baseline,-0.0248,0.2038,0.1109
+same_day,full,0.0099,0.0519,0.0548
+same_day,sentiment,0.077,-0.0169,0.1247

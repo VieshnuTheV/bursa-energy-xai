@@ -1,0 +1,8 @@
+strategy,cost_bps,total_return,ann_return,ann_sharpe,max_drawdown,n_trades
+baseline / logreg (default),10,0.3114,0.0978,1.6072,-0.0428,264
+baseline / logreg (thresh),10,0.4687,0.1415,1.8698,-0.0461,289
+full / logreg (default),10,0.0574,0.0194,0.2257,-0.0919,363
+baseline / random_forest (default),10,0.2884,0.0912,1.3051,-0.0493,222
+baseline / xgboost (default),10,0.2543,0.0811,0.9147,-0.0713,297
+brent_only / logreg (default),10,0.3594,0.1115,1.9365,-0.0391,231
+buy_and_hold,0,0.1921,0.0624,0.4129,-0.1778,1

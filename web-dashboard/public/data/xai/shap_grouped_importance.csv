@@ -1,0 +1,4 @@
+group,random_forest,xgboost,logreg,lstm
+price_macro,53.8,57.6,36.9,21.1
+sentiment,30.3,24.6,49.1,51.4
+technical,15.9,17.8,14.0,27.4

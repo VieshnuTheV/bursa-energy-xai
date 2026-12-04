@@ -1,0 +1,7 @@
+model,protocol,brent_shap_rank,brent_shap_share,brent_lofo_dmcc,sentiment_shap_share,sentiment_group_dmcc,macro_shap_share,macro_group_dmcc,rho_shap_lime,rho_shap_lofo,n_features_helping
+logreg,same_day,1,0.1203,0.1122,0.4972,-0.0692,0.2751,0.135,0.9788,-0.4643,1
+logreg,close_safe,11,0.047,-0.0012,0.4933,0.0457,0.2931,-0.0181,0.9567,-0.3633,0
+random_forest,same_day,1,0.2056,0.1337,0.2949,-0.0034,0.4992,0.1557,0.9591,0.3296,1
+random_forest,close_safe,15,0.0286,-0.022,0.3618,-0.0063,0.3365,-0.0039,0.899,0.1128,0
+xgboost,same_day,1,0.2411,0.1039,0.2659,-0.0092,0.5642,0.1233,0.9348,0.2954,1
+xgboost,close_safe,17,0.0087,0.0021,0.2427,0.0001,0.605,0.054,0.8935,0.2018,0

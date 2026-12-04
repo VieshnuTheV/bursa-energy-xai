@@ -1,0 +1,13 @@
+variant_index,model,delta_mcc,ci_low,ci_high
+proxy14_drift,logreg,0.0457,-0.0122,0.1047
+proxy14_drift,random_forest,-0.0089,-0.0797,0.0616
+proxy14_drift,xgboost,0.0026,-0.0688,0.0639
+proxy14_rebal,logreg,0.0705,-0.0183,0.1463
+proxy14_rebal,random_forest,-0.0252,-0.1089,0.0421
+proxy14_rebal,xgboost,0.0227,-0.0838,0.1099
+official7_drift,logreg,0.0354,-0.0623,0.1235
+official7_drift,random_forest,0.0068,-0.0786,0.0858
+official7_drift,xgboost,-0.0545,-0.1443,0.04
+official7_rebal,logreg,0.0139,-0.061,0.0859
+official7_rebal,random_forest,0.0195,-0.0569,0.0923
+official7_rebal,xgboost,-0.0389,-0.1077,0.0281

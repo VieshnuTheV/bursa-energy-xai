@@ -1,0 +1,28 @@
+model,kind,x,y,spearman_rho,p_value,ci_low,ci_high
+logreg,attribution vs predictive value,shap_share,lofo_dmcc,-0.3633,0.0527,-0.7052,0.0956
+logreg,attribution vs predictive value,lime_share,lofo_dmcc,-0.3824,0.0406,-0.714,0.0619
+logreg,attribution vs predictive value,perm_auc_drop,lofo_dmcc,0.2231,0.2447,-0.1779,0.5778
+logreg,attribution vs predictive value,shap_share,lofo_dauc,0.0118,0.9515,-0.4359,0.4872
+logreg,attribution vs predictive value,lime_share,lofo_dauc,-0.0798,0.6807,-0.4905,0.4117
+logreg,attribution vs predictive value,perm_auc_drop,lofo_dauc,0.5419,0.0024,0.1517,0.8405
+logreg,attribution vs attribution,shap_share,lime_share,0.9567,0.0,0.8811,0.9847
+logreg,attribution vs attribution,shap_share,perm_auc_drop,0.136,0.4819,-0.2932,0.5582
+logreg,attribution vs attribution,lime_share,perm_auc_drop,0.0108,0.9555,-0.4133,0.4219
+random_forest,attribution vs predictive value,shap_share,lofo_dmcc,0.1128,0.5601,-0.2985,0.475
+random_forest,attribution vs predictive value,lime_share,lofo_dmcc,0.0936,0.6292,-0.3022,0.4505
+random_forest,attribution vs predictive value,perm_auc_drop,lofo_dmcc,0.3562,0.0579,-0.0149,0.6477
+random_forest,attribution vs predictive value,shap_share,lofo_dauc,0.1606,0.4053,-0.2318,0.5407
+random_forest,attribution vs predictive value,lime_share,lofo_dauc,0.1163,0.5481,-0.309,0.4874
+random_forest,attribution vs predictive value,perm_auc_drop,lofo_dauc,0.6552,0.0001,0.3185,0.8534
+random_forest,attribution vs attribution,shap_share,lime_share,0.899,0.0,0.752,0.9669
+random_forest,attribution vs attribution,shap_share,perm_auc_drop,0.3724,0.0466,-0.0158,0.6838
+random_forest,attribution vs attribution,lime_share,perm_auc_drop,0.2202,0.2511,-0.1885,0.5796
+xgboost,attribution vs predictive value,shap_share,lofo_dmcc,0.2018,0.2939,-0.1673,0.5251
+xgboost,attribution vs predictive value,lime_share,lofo_dmcc,0.1101,0.5696,-0.2759,0.4697
+xgboost,attribution vs predictive value,perm_auc_drop,lofo_dmcc,0.1811,0.3472,-0.2412,0.5586
+xgboost,attribution vs predictive value,shap_share,lofo_dauc,-0.2279,0.2345,-0.5884,0.1716
+xgboost,attribution vs predictive value,lime_share,lofo_dauc,-0.22,0.2515,-0.5939,0.2107
+xgboost,attribution vs predictive value,perm_auc_drop,lofo_dauc,0.5127,0.0045,0.0992,0.8078
+xgboost,attribution vs attribution,shap_share,lime_share,0.8935,0.0,0.7059,0.9742
+xgboost,attribution vs attribution,shap_share,perm_auc_drop,-0.3673,0.05,-0.6457,-0.0285
+xgboost,attribution vs attribution,lime_share,perm_auc_drop,-0.3431,0.0684,-0.5951,-0.0039
