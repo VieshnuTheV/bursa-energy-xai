@@ -10,6 +10,7 @@ venv/
 # Data not redistributed (rebuilt by notebooks 01-03)
 data/raw/
 data/validation/
+results/finbert_validation/disagreements.csv
 data/interim/news_*.csv
 data/interim/daily_news.csv
 data/processed/splits/*.pkl

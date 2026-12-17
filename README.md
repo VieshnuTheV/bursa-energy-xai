@@ -28,7 +28,7 @@ All the code is in **Jupyter notebooks** in [`notebooks/`](notebooks/). Run them
 │   ├── 12_walk_forward_significance.ipynb  2022/23/24 walk-forward + bootstrap, permutation, DM tests
 │   ├── 13_attribution_vs_predictive_value.ipynb  SHAP / LIME / permutation vs leave-one-feature-out value
 │   ├── 14_timing_robustness.ipynb  what is known at the Bursa close? lagged-Brent protocol + gap/intraday split
-│   ├── 15_finbert_validation.ipynb blind stratified sample for manual FinBERT validation
+│   ├── 15_finbert_validation.ipynb FinBERT checked against 300 headlines labelled by two raters
 │   ├── 16_close_safe_primary.ipynb ablation, backtest and attribution audit on close-safe inputs
 │   ├── 17_sentiment_timing_check.ipynb construction check, lead-lag map, alignment sweep
 │   ├── 18_lstm_walk_forward.ipynb  tuned LSTM on walk-forward folds under both protocols
@@ -117,7 +117,7 @@ The primary results use **close-safe** inputs, meaning only information known at
 
 - **No reliable next-day skill once timing is enforced.** Close-safe baseline MCC is 0.040–0.047 for all four models, and none of 26 close-safe configurations is significant after Holm correction (notebooks 14, 16, 18). This holds on all four index constructions (notebook 19).
 - **The same-day edge is a timing effect.** With same-day inputs, Logistic Regression reaches MCC 0.192, and 0.270 in 2024 as the best single year. This depends on Brent prices that settle after the Bursa close (about 03:00 MYT next day) and mostly predicts the next opening gap. Traded from the open, it loses 5.0% after costs (notebook 14).
-- **Sentiment gives no statistically reliable gain** under either protocol. The largest close-safe gain, Logistic Regression +0.046 (95% CI −0.013 to 0.103), shrinks on other index variants, and the sentiment series is only weakly related to returns at every lag (notebooks 16, 17, 19). FinBERT validation against manual labels is in progress (notebook 15).
+- **Sentiment gives no statistically reliable gain** under either protocol. The largest close-safe gain, Logistic Regression +0.046 (95% CI −0.013 to 0.103), shrinks on other index variants, and the sentiment series is only weakly related to returns at every lag (notebooks 16, 17, 19). Against 300 headlines labelled by two independent raters, FinBERT agrees only moderately with the manual labels (corpus-weighted accuracy 68.2%, Cohen's κ 0.57, against inter-rater κ 0.71), so measurement noise may weaken the sentiment signal (notebook 15).
 - **Explanations describe models, not value or timing.** SHAP and LIME ranked same-day Brent first in every model but could not reveal its post-close timing. With close-safe inputs no feature measurably helps, yet SHAP and LIME still agree closely, with rank correlation 0.89–0.96 (notebooks 13, 16).
 - **No close-safe strategy beats buy-and-hold** after 10 bps costs: +0.4% for the best strategy against +19.2% (notebook 16).
 - **Tuning the LSTM does not change the picture** (notebook 18), and at the weekly horizon every model is at or below chance (notebook 11).

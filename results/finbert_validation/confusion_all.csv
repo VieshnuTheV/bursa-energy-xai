@@ -1,0 +1,4 @@
+,manual positive,manual neutral,manual negative
+FinBERT positive,84,11,5
+FinBERT neutral,34,55,11
+FinBERT negative,11,14,75
